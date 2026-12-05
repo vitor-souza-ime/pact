@@ -1,0 +1,7 @@
+.......................................Calibration candidate: {"accel_gain": 2.849999999999999, "brake_gain": 12.000000000000002, "kp": 0.4, "assumed_brake": 2.5, "max_hold_speed": 0.0, "max_hold_travel_m": 0.0, "hold_brake": 0.15, "passed": true, "failed_checks": []}
+Calibration diagnostics: /tmp/tmpiyr588y1
+................
+----------------------------------------------------------------------
+Ran 55 tests in 2.556s
+
+OK

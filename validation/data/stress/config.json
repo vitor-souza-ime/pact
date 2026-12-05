@@ -1,0 +1,66 @@
+{
+  "backend": "synthetic_kinematic",
+  "dt": 0.1,
+  "steps": 200,
+  "seeds": [
+    3200,
+    3201,
+    3202,
+    3203,
+    3204,
+    3205,
+    3206,
+    3207,
+    3208,
+    3209
+  ],
+  "parameters": {
+    "vmax": 4.0,
+    "brake": 2.5,
+    "reaction": 0.2,
+    "half_lane": 1.75,
+    "half_vehicle": 0.85,
+    "lateral_buffer": 0.15,
+    "range_buffer": 0.6,
+    "range_error": 0.15,
+    "lane_error": 0.06,
+    "approach_bound": 0.6,
+    "lane_growth": 0.055,
+    "odom_growth": 0.012,
+    "drift_base": 0.025,
+    "drift_per_speed": 0.035,
+    "timeout": 1.0
+  },
+  "scenarios": [
+    "nominal",
+    "lane_dropout",
+    "range_freeze",
+    "combined",
+    "early_obstacle",
+    "long_dropout",
+    "late_freeze",
+    "repeated",
+    "dynamic",
+    "odom_bias",
+    "narrow",
+    "weak_brake"
+  ],
+  "methods": [
+    "hold",
+    "fixed_timeout",
+    "immediate_stop",
+    "cbf",
+    "cbf_dwell",
+    "pact_no_dwell",
+    "pact",
+    "cbf_smooth",
+    "pact_latest"
+  ],
+  "memory": true,
+  "actuator_scale": 1.0,
+  "governor": {
+    "dwell_s": 3.0,
+    "contraction_per_s": 1.5,
+    "release_jerk_limit": 3.0
+  }
+}

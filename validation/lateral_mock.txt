@@ -1,0 +1,1 @@
+BICYCLE MOCK ONLY: 96/96 pass; 28800 steps; max absolute offset 0.081934 m

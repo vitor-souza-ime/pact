@@ -1,0 +1,4 @@
+Calibration candidate: {"accel_gain": 2.849999999999999, "brake_gain": 12.000000000000002, "kp": 0.4, "assumed_brake": 2.5, "max_hold_speed": 0.0, "max_hold_travel_m": 0.0, "hold_brake": 0.15, "passed": true, "failed_checks": []}
+Calibration diagnostics: /tmp/tmp1ieesrlo/calibration
+Analyzed 288 main episodes and 96 additional sweep episodes.
+TEST DOUBLE ONLY: 288 main + 96 sweep episodes; compressed logs, resume, paired analysis, figures verified.

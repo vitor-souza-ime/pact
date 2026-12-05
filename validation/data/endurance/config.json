@@ -1,0 +1,44 @@
+{
+  "dt": 0.1,
+  "seeds": [
+    3300,
+    3301,
+    3302,
+    3303,
+    3304
+  ],
+  "durations_s": [
+    60,
+    300
+  ],
+  "parameters": {
+    "vmax": 4.0,
+    "brake": 2.5,
+    "reaction": 0.2,
+    "half_lane": 1.75,
+    "half_vehicle": 0.85,
+    "lateral_buffer": 0.15,
+    "range_buffer": 0.6,
+    "range_error": 0.15,
+    "lane_error": 0.06,
+    "approach_bound": 0.6,
+    "lane_growth": 0.055,
+    "odom_growth": 0.012,
+    "drift_base": 0.025,
+    "drift_per_speed": 0.035,
+    "timeout": 1.0
+  },
+  "methods": [
+    "hold",
+    "fixed_timeout",
+    "immediate_stop",
+    "cbf",
+    "cbf_dwell",
+    "pact_no_dwell",
+    "pact",
+    "cbf_smooth",
+    "pact_latest"
+  ],
+  "scenario": "endurance",
+  "trace_policy": "first seed each duration; all episode summaries"
+}
