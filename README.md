@@ -130,3 +130,7 @@ PACT is a research prototype for controlled simulation, not a certified vehicle 
 When referring to this implementation, cite the manuscript when bibliographic details become available and include the repository URL and the Git commit identifier used in your experiments. The manuscript is a research work; no journal acceptance, DOI or publication date is asserted here.
 
 Repository: https://github.com/vitor-souza-ime/pact
+
+## License
+
+The PACT source code is distributed under the MIT License. See the [LICENSE](LICENSE) file for details. Third-party dependencies remain subject to their respective licenses. This software license does not establish licensing terms for the separately hosted experimental dataset.
